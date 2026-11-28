@@ -1,0 +1,15 @@
+.venv/
+.venv-build/
+__pycache__/
+*.py[cod]
+.backups/
+build/
+dist/
+releases/
+*.spec
+*.log
+.env
+.env.*
+!.env.example
+*.iso
+*.qcow2
